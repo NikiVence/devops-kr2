@@ -1,3 +1,5 @@
+# KR2: Aliev
+# KR2: Aliev
 import os
 import socket
 
